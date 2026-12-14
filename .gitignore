@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+Thumbs.db
+.DS_Store
+/Check_*/
+/02_MV/checks/probe.mp4
+/02_MV/checks/board.jpg
+/02_MV/checks/pick.jpg
+# Local factory instruments, downloaded sample libraries and original path-specific backups.
+/04_Assets/PRISM_PANIC_V10_HYPERDRIVE/FactoryPacks/
+/04_Assets/PRISM_PANIC_V10_HYPERDRIVE/samples/
+/04_Assets/Original_Music_Scripts.zip

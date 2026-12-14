@@ -1,0 +1,11 @@
+# Preserve the SHA-256 checksums of the archived files, including original line endings.
+* -text
+*.py diff=python
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+01_Music/**/*.wav filter=lfs diff=lfs merge=lfs -text
+02_MV/media/*.wav filter=lfs diff=lfs merge=lfs -text
+02_MV/Delivery/*.zip filter=lfs diff=lfs merge=lfs -text
+04_Assets/*/Delivery/*.wav filter=lfs diff=lfs merge=lfs -text
+04_Assets/*/work/v08_raw_cache/*.wav filter=lfs diff=lfs merge=lfs -text
+04_Assets/*/work/v14_*.wav filter=lfs diff=lfs merge=lfs -text
+04_Assets/*/work/bridge/*.wav filter=lfs diff=lfs merge=lfs -text
